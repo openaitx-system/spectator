@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=JonasGruenwald&project=spectator&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 ## <img width=16 src="https://raw.githubusercontent.com/JonasGruenwald/spectator/refs/heads/main/spectator/src/spectator/internal/assets/lucy_spectator.svg"> Spectator
 
 [![Package Version](https://img.shields.io/hexpm/v/spectator)](https://hex.pm/packages/spectator)
